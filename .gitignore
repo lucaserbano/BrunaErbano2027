@@ -1,0 +1,4 @@
+.DS_Store
+# Fotos de câmera em alta resolução: ficam só no computador/iCloud.
+/fotos/
+.claude/
