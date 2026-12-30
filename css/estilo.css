@@ -221,7 +221,6 @@ h1 b.claro { color: inherit; }                        /* segundo destaque na mes
 .dois-publicos + .botoes { margin-top: clamp(36px, 4vw, 56px); justify-content: center; }
 .chamada { display: grid; gap: 36px; justify-items: start; }
 .chamada-texto { display: grid; gap: 24px; }
-.junto { white-space: nowrap; }
 .chamada .serifa { max-width: 24em; font-size: clamp(25px, 2.4vw, 35px); line-height: 1.2; }
 @media (max-width: 860px) {
   .dois-publicos { --d: min(100%, 320px); flex-direction: column; gap: 20px; }
