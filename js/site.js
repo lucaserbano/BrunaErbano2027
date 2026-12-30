@@ -91,11 +91,12 @@
     var c = (window.CONTATO || {})[el.dataset.zap];
     if (!c || !c.numero) return;
     var a = document.createElement('a');
-    a.className = 'botao botao-claro';
+    a.className = 'botao botao-safira';
     a.href = 'https://wa.me/' + c.numero + '?text=' + encodeURIComponent(c.mensagem);
     a.target = '_blank';
     a.rel = 'noopener';
-    a.textContent = 'Conversar no WhatsApp';
+    a.textContent = el.dataset.rotulo;
+    a.setAttribute('aria-label', el.dataset.rotulo + ': conversar no WhatsApp');
     el.replaceWith(a);
   });
 })();
