@@ -36,6 +36,7 @@
     var fim = ABERTA[i].match(NUM), n = 0;
     return FECHADA[i].replace(NUM, function (v) { return (+v + (fim[n++] - v) * t).toFixed(2); });
   }
+  window.VALVA = { folheto: folheto };  /* usado também em js/animacao.js */
   function desenha(svg, t) {
     svg.dataset.t = t;
     svg.querySelectorAll('path').forEach(function (p, i) { p.setAttribute('d', folheto(i, t)); });

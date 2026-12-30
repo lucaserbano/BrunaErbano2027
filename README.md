@@ -17,12 +17,12 @@ Depois abra `http://localhost:8000`.
 | Textos | direto no HTML de cada página |
 | Números de WhatsApp | `js/contato.js` |
 | Cores, tipos e layout | `css/estilo.css` |
+| Animação do Início | ritmo em `js/animacao.js`; duração em `.animacao`, no `css/estilo.css` |
 | Fotos e logos leves | `public/`, gerados por `tools/build-assets.sh` |
 
 ## Antes de publicar no domínio
 
 1. Trocar todos os marcadores: `grep -n "pendente" *.html`
 2. Preencher `js/contato.js`
-3. Implementar a animação em `#animacao`, no `index.html`
-4. Remover a linha `noindex` de todas as páginas, menos da 404
-5. Mover `brunaerbano.com.br` do repositório antigo para este (Settings > Pages)
+3. Remover a linha `noindex` de todas as páginas, menos da 404
+4. Mover `brunaerbano.com.br` do repositório antigo para este (Settings > Pages)

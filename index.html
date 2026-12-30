@@ -28,6 +28,7 @@
   <script>document.documentElement.className = 'js'</script>
   <script src="js/contato.js" defer></script>
   <script src="js/site.js" defer></script>
+  <script src="js/animacao.js" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Physician", "@id": "https://brunaerbano.com.br/#dra-bruna", "name": "Dra. Bruna Erbano", "url": "https://brunaerbano.com.br/", "image": "https://brunaerbano.com.br/public/og.jpg", "description": "Cardiologista dedicada às doenças valvares do coração, com consulta e ecocardiograma no mesmo atendimento, em Curitiba.", "medicalSpecialty": "Cardiovascular", "email": "contato@brunaerbano.com.br", "address": {"@type": "PostalAddress", "streetAddress": "Av. Visconde de Guarapuava, 4628, Batel", "addressLocality": "Curitiba", "addressRegion": "PR", "postalCode": "80240-010", "addressCountry": "BR"}, "identifier": [{"@type": "PropertyValue", "propertyID": "CRM-PR", "value": "34.946"}, {"@type": "PropertyValue", "propertyID": "RQE", "value": "92.675"}, {"@type": "PropertyValue", "propertyID": "RQE", "value": "38.818"}], "sameAs": ["https://instagram.com/bruna.erbano"]}</script>
 </head>
 <body>
@@ -66,8 +67,10 @@
       </div>
     </section>
 
-    <!-- RESERVADO: animação de separação, guiada pela rolagem. Em branco até ser implementada. -->
-    <div class="reservado" id="animacao" aria-hidden="true"></div>
+    <!-- A valva vira o símbolo, conforme a rolagem (js/animacao.js). Sem JS ou com movimento reduzido, fica o símbolo parado. -->
+    <div class="animacao" id="animacao" aria-hidden="true">
+      <div class="cena"><svg viewBox="0 0 255.16 255.15"><path d="M255.16,169.43L255.16,197.33L143.53,197.33L143.53,255.16L111.63,255.16L111.63,197.33L0.00,197.33L0.00,169.43ZM255.16,57.80L255.16,85.71L0.00,85.71L0.00,57.80L111.63,57.80L111.63,-0.00L143.53,-0.00L143.53,57.80ZM143.53,113.61L255.16,113.61L255.16,141.52L143.53,141.52ZM0.00,113.61L111.63,113.61L111.63,141.52L0.00,141.52Z"/></svg></div>
+    </div>
 
     <nav class="caminhos escuro" aria-label="Caminhos de atendimento">
       <a class="caminho" href="doencas-valvares.html">
