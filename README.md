@@ -20,9 +20,10 @@ Depois abra `http://localhost:8000`.
 | Animação do Início | ritmo em `js/animacao.js`; duração em `.animacao`, no `css/estilo.css` |
 | Fotos e logos leves | `public/`, gerados por `tools/build-assets.sh` |
 
-## Antes de publicar no domínio
+## No ar
 
-1. Trocar todos os marcadores: `grep -n "pendente" *.html`
-2. Preencher `js/contato.js`
-3. Remover a linha `noindex` de todas as páginas, menos da 404
-4. Mover `brunaerbano.com.br` do repositório antigo para este (Settings > Pages)
+Publicado em https://brunaerbano.com.br (domínio no arquivo `CNAME`; não apagar).
+
+- Mudou o conteúdo de uma página: atualize a data dela (`lastmod`) em `sitemap.xml`.
+- Página nova: inclua em `sitemap.xml` e no menu e rodapé das outras.
+- A `404.html` é a única com `noindex`.
