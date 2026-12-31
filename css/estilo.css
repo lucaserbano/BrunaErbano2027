@@ -94,9 +94,7 @@ h1 b.claro { color: inherit; }                        /* segundo destaque na mes
 
 /* Conteúdo pendente: só existe na prévia */
 .pendente { display: inline-block; padding: 9px 14px; border: 1px dashed currentColor; font: 400 14px/1.4 var(--sans); }
-.foto-pendente { display: grid; place-items: center; padding: 24px; background: var(--prussiano-claro); color: var(--porcelana); text-align: center; }
 .foto-abre { width: 100%; max-width: 500px; height: auto; aspect-ratio: 4 / 5; max-height: 620px; justify-self: end; object-fit: cover; }
-.foto-pendente span { max-width: 17em; font-size: 14px; line-height: 1.45; }
 
 /* ---------- topo ---------- */
 .topo { position: absolute; inset: 0 0 auto; z-index: 30; color: var(--porcelana); }
@@ -271,12 +269,10 @@ h1 b.claro { color: inherit; }                        /* segundo destaque na mes
 .no-dia .plano { margin-top: 8px; padding: 16px 20px; background: var(--safira-botao); border: 0; font-weight: 600; }
 @media (max-width: 860px) { .trajeto-grade { grid-template-columns: 1fr; } .trajeto-grade > h2 { position: static; } .trajeto { --t: 48px; } }
 
-.par { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 104px); align-items: center; }
-.par .foto-pendente { aspect-ratio: 5 / 4; }
 .par-texto { display: grid; gap: 28px; justify-items: start; }
 .preparo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 104px); align-items: start; }
 .preparo > div { display: grid; gap: 40px; justify-items: start; }
-@media (max-width: 860px) { .par, .preparo { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .preparo { grid-template-columns: 1fr; } }
 
 /* ---------- intervenção ---------- */
 .procedimentos { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); margin-top: clamp(40px, 5vw, 72px); }
@@ -326,8 +322,9 @@ h1 b.claro { color: inherit; }                        /* segundo destaque na mes
 .contato address { font-style: normal; }
 .contato address p { font-size: 17px; }
 .contato address .botao { margin-top: 20px; }
-.contato-email { font-size: 17px; text-decoration-thickness: 1px; text-underline-offset: .25em; overflow-wrap: anywhere; }
-.contato-email:hover { color: var(--safira-botao); }
+.contato-link { font-size: 17px; text-decoration-thickness: 1px; text-underline-offset: .25em; overflow-wrap: anywhere; }
+.contato-link:hover { color: var(--safira-botao); }
+.contato-redes { display: grid; gap: 10px; }
 .mapa { min-height: 460px; background: #D9CEBA; }
 .mapa iframe { display: block; width: 100%; height: 100%; min-height: 460px; border: 0; }
 @media (max-width: 860px) { .contato .dentro { grid-template-columns: minmax(0, 1fr); } .mapa, .mapa iframe { min-height: 380px; } }
