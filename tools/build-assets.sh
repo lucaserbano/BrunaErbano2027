@@ -11,7 +11,8 @@ precisa() { [ -n "${FORCE:-}" ] || [ ! -f "$1" ]; }
 # 1. Fotos da Dra. Bruna: três larguras em WebP, sem metadados.
 for f in fotos/*.jpg; do
   [ -f "$f" ] || continue
-  n=$(basename "$f" .jpg)
+  # nome sem espaço, acento ou parêntese: o srcset não aceita
+  n=$(python3 -c 'import re,sys,unicodedata as u; print(re.sub(r"[^A-Za-z0-9]+","-","".join(c for c in u.normalize("NFD",sys.argv[1]) if not u.combining(c))).strip("-"))' "$(basename "$f" .jpg)")
   for w in 640 1080 1600; do
     s="public/fotos/$n-$w.webp"
     precisa "$s" && cwebp -quiet -q 80 -m 6 -metadata none -resize "$w" 0 "$f" -o "$s"
